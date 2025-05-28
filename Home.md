@@ -1,6 +1,15 @@
 
 # BatoCode-Arcade
 
+
+<img src="https://raw.githubusercontent.com/RAMRaiders/batocode-arcade/main/pkgbuild/images/batocode-arcade-marquee.png" alt="BatoCode-Arcade Logo" width="550"/>
+
+
+---
+
+
+BatoCode-Arcade is a streamlined Linux desktop client purpose-built to transform your [MakeCode Arcade](https://arcade.makecode.com/) games into a seamless kiosk-style experience. It launches your exported games in fullscreen, sandbox-free Electron environments — perfect for arcades, exhibits, classrooms, and embedded devices like Raspberry Pi. Whether you’re showcasing a single game or building a curated collection, BatoCode-Arcade offers a focused, distraction-free launcher optimized for gamepad or minimal input navigation. Run it in your [Batocera Linux](https://batocera.org/) and bring your creations to life on real arcade hardware.
+
 ## How to install it
 
 ## How to use it
