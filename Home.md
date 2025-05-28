@@ -1,18 +1,38 @@
+## About
 
-# BatoCode-Arcade
+<img src="https://raw.githubusercontent.com/RAMRaiders/batocode-arcade/main/pkgbuild/images/batocode-arcade-image.png" alt="BatoCode-Arcade  preview image" width="800"/>
+
+**BatoCode-Arcade** is a lightweight Linux desktop client designed to give your [MakeCode Arcade](https://arcade.makecode.com/) games a true arcade feel. It runs your exported games in fullscreen, sandbox-free Electron environments — ideal for arcades, exhibits, classrooms, or embedded setups like the Raspberry Pi.
+
+Whether you’re showcasing a single title or curating a full game library, BatoCode-Arcade provides a distraction-free, gamepad-friendly launcher that keeps the focus on play. Best of all, it now runs on [Batocera Linux](https://batocera.org/), letting you experience your creations on authentic arcade hardware.
 
 
-<img src="https://raw.githubusercontent.com/RAMRaiders/batocode-arcade/main/pkgbuild/images/batocode-arcade-marquee.png" alt="BatoCode-Arcade Logo" width="550"/>
+### The Story Behind It
+
+A long time ago, in a galaxy not so far away… I decided to build a small arcade cabinet for my son. The idea was to let him experience the magic of retro gaming and learn how video games have evolved over time. What started as a simple project had a surprisingly big impact on him — it sparked a deep curiosity. Before long, he was researching vintage consoles, classic home computers, and legendary games from past decades.
+
+I was honestly amazed when I heard him chatting with his school friends about the Odyssey 2 and the original Game Boy. His interest kept growing, and eventually, it shifted toward understanding how games are made. That’s when he discovered Microsoft MakeCode Arcade, a platform that lets beginners create games using drag-and-drop code blocks.
+
+He started building his own games and testing them in the small preview window built into the editor. One day, he asked me: “Can we run my games on the arcade cabinet?” That simple question kicked off the next chapter of our project. After some digging, I realized MakeCode Arcade exports were only supported on Windows — not ideal, since our cabinet runs on Linux.
+
+So, I rolled up my sleeves and built a custom wrapper app that would let his MakeCode Arcade games run smoothly on our Linux arcade setup. And that’s how BatoCode-Arcade was born — turning curiosity into creation, and code into something truly playable.
 
 
----
+## Installing in Batocera Linux OS
 
+1. Access your Batocera system command line
 
-BatoCode-Arcade is a streamlined Linux desktop client purpose-built to transform your [MakeCode Arcade](https://arcade.makecode.com/) games into a seamless kiosk-style experience. It launches your exported games in fullscreen, sandbox-free Electron environments — perfect for arcades, exhibits, classrooms, and embedded devices like Raspberry Pi. Whether you’re showcasing a single game or building a curated collection, BatoCode-Arcade offers a focused, distraction-free launcher optimized for gamepad or minimal input navigation. Run it in your [Batocera Linux](https://batocera.org/) and bring your creations to life on real arcade hardware.
+  You can achieve this in many ways, but in this guide we'll only be covering the SSH way. SSH should be enabled by default but you can double check it in your Batocera UI by accessing the settings check the Services tab 
 
-## How to install it
+There are multiple ways you can install this app in your Batocera Linux:
+- Pacman Repo
 
-## How to use it
+  asdad
+
+- fsf
+  asfas
+
+## Usage
 
 ## Building
 
