@@ -215,9 +215,7 @@ Navigate inside the app and you should find your new game added. Have fun!
 
 ## Building
 
-MakOcera is an Electron-based application designed to launch MakeCode Arcade games in fullscreen kiosk mode, optimized for running on Batocera gaming systems. It is basically just a packaged Chromium browser loading the Makecode Kiosk public web page.
-
-### From source
+If you want to build the project locally from source:
 
 1. Clone this repository:
   ```bash
@@ -244,9 +242,9 @@ MakOcera is an Electron-based application designed to launch MakeCode Arcade gam
   This command will launch the Electron app opening the Makecode Arcade kiosk URL in fullscreen kiosk mode.
 
 
-### Building for Linux
+### Building a distribution
 
-  To create distributable packages for Linux (AppImage and tar.gz), run:
+  To create the distributable package run:
 
   ```bash
     npm run dist
