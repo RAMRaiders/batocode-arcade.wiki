@@ -20,14 +20,35 @@ So, I rolled up my sleeves and built a custom wrapper app that would let his Mak
 
 ## Installing in Batocera Linux OS
 
-1. Access your Batocera system command line
+The easiest way to install **BatoCode-Arcade** on Batocera is by using the custom Pacman repository hosted by this project.
 
-  You can achieve this in many ways, but in this guide we'll only be covering the SSH way. SSH should be enabled by default but you can double check it in your Batocera UI by accessing the settings check the Services tab 
+### 🔧 Steps:
 
-There are multiple ways you can install this app in your Batocera Linux:
-- Pacman Repo
+1. **Open a Terminal**
 
-  asdad
+   Access the Batocera terminal either locally or via SSH:  
+   ```bash
+   ssh root@batocera.local
+   ```
+2. **Add the Custom Repository**
+
+   Append the correct repository for your system architecture:
+   ```bash
+   arch=$(uname -m); grep -q "\[batocode-arcade\]" /userdata/system/pacman/pacman.conf || echo -e "\n[batocode-arcade]\nSigLevel = Optional TrustAll\nServer = https://ramraiders.github.io/batocode-arcade/repo-db-$arch" >> /userdata/system/pacman/pacman.conf
+   ```
+3. **Update the Package Database**
+
+   Refresh the package list to include the new repo:
+   ```bash
+   pacman -Sy
+   ```
+5. **Install BatoCode-Arcade**
+
+Use Pacman to install the package:
+```bash
+pacman -S ports-batocode-arcade
+```
+
 
 - fsf
   asfas
