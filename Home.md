@@ -94,32 +94,6 @@ This project uses Github Actions together with Github pages to host two Pacman r
 ### Installing manually
 
 
-### Updating
- From the repository run 
-
-```bash
-pacman -Sy
-```
-
-to update the pacman db
-
-and then
-```bash
-pacman -S ports-batocode-arcade
-```
-
-### Uninstalling
-
-If you installed this project from the repo, just run:
-
-```bash
-packman -R ports-batocode-arcade
-```
-
-
-## Usage
-
-In Batocera you'll find the project inside the Ports system folder. Just
 
 ### Gamelist.xml
 
@@ -174,6 +148,43 @@ Currently, this file exists here only to map the exit app action that by default
   ]
 }
 ```
+
+
+### Updating
+ From the repository run 
+
+```bash
+pacman -Sy
+```
+
+to update the pacman db
+
+and then
+```bash
+pacman -S ports-batocode-arcade
+```
+
+### Uninstalling
+
+If you installed this project from the repo, just run:
+
+```bash
+packman -R ports-batocode-arcade
+```
+
+
+## Usage
+
+In Batocera you'll find the project inside the Ports system folder. Just select it and it will start right away.
+
+### Creating your games
+
+To create your own games, you must do so using an internet browser by accessing the official [Microsoft Makecode Arcade](https://arcade.makecode.com/) website. There are plenty of tutorials in there. Check them out.
+
+
+### Adding games
+
+You can add any shared games to the platform. Access your own or any community games in a browser, inside the game editor you must press the share button and then click the option with a joystick action named kiosk. It will open an input field for you to add a code. Then in your Batocode-Arcade app select the **add game** option where a qrcode and a code show be displayed. Grab the code and put it in the previous mentioned input field. Your game will be add right away.
 
 
 ## Building
