@@ -22,7 +22,7 @@ So, I rolled up my sleeves and built a custom wrapper app that would let his Mak
 
 The easiest way to install **BatoCode-Arcade** on Batocera is by using the custom Pacman repository hosted by this project.
 
-### Install from repository
+### Installing from repository
 
 This project uses Github Actions together with Github pages to host two Pacman repositories ready to be used. This is the preferred installation method as it exports all the media files and gamelist details.
 
@@ -46,7 +46,7 @@ This project uses Github Actions together with Github pages to host two Pacman r
    - x86_64 packages are released in https://ramraiders.github.io/batocode-arcade/repo-db-x86_64
    - aarch64 packages are released in https://ramraiders.github.io/batocode-arcade/repo-db-aarch64
 
-   If you are unsure about your system architecture run `uname -m`.
+   If you are unsure about your system architecture run `uname -m` to find out.
 
    Edit the local Pacman config file `/userdata/system/pacman/pacman.conf` and add the following lines, using the correct repo server **for your architecture**:
 
@@ -117,8 +117,64 @@ packman -R ports-batocode-arcade
 ```
 
 
-
 ## Usage
+
+In Batocera you'll find the project inside the Ports system folder. Just
+
+### Gamelist.xml
+
+Installing from the repo will append the following info automatically. If you installed manually, you can just copy it here and append in `/userdata/roms/ports/gamelist.xml` inside the root tag:
+
+```bash
+<game>
+	<path>./batocode-arcade.sh</path>
+	<name>BatoCode Arcade</name>
+	<desc>BatoCode Arcade is a streamlined Linux desktop client purpose-built to transform your MakeCode Arcade games into a seamless kiosk-style experience.
+		Designed for plug-and-play simplicity, it launches your exported games in fullscreen, sandbox-free Electron environments — perfect for arcades, exhibits, classrooms, and embedded devices like Raspberry Pi.
+		Whether you are showcasing a single game or building a curated collection, BatoCode Arcade offers a focused, distraction-free launcher optimized for gamepad or minimal input navigation.
+		Pair it with Batocera to bring your MakeCode creations to life on real arcade hardware.</desc>
+	<image>./images/batocode-arcade-image.png</image>
+	<video>./videos/batocode-arcade-video.mp4</video>
+	<marquee>./images/batocode-arcade-marquee.png</marquee>
+	<thumbnail>./images/batocode-arcade-thumb.png</thumbnail>
+	<fanart>./images/batocode-arcade-fanart.png</fanart>
+	<rating>5</rating>
+	<releasedate>20250527T230525</releasedate>
+	<developer>RAM Raiders</developer>
+	<publisher>RAM Raiders</publisher>
+	<genre>Various</genre>
+	<arcadesystemname>Microsoft Make Code Arcade Kiosk</arcadesystemname>
+	<players>1-4</players>
+	<kidgame>true</kidgame>
+	<lang>en</lang>
+	<region>World</region>
+</game>
+```
+
+### Pad to key
+
+If you installed from the repo this is already installed, else you'll need to add it create it in `/userdata/roms/ports/batocode-arcade.sh.keys`, feel free to add more shortcuts if you feel useful.
+
+Currently, this file exists here only to map the exit app action that by default is (Alt + F4) or (Ctrl + q).
+
+```bash
+{
+  "actions_player1": [
+    {
+      "trigger": [
+        "hotkey",
+        "start"
+      ],
+      "type": "key",
+      "target": [
+        "KEY_LEFTALT",
+        "KEY_F4"
+      ]
+    }
+  ]
+}
+```
+
 
 ## Building
 
