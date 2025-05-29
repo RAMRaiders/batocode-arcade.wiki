@@ -179,12 +179,38 @@ In Batocera you'll find the project inside the Ports system folder. Just select 
 
 ### Creating your games
 
-To create your own games, you must do so using an internet browser by accessing the official [Microsoft Makecode Arcade](https://arcade.makecode.com/) website. There are plenty of tutorials in there. Check them out.
+To create your own games, you must do so using an internet browser and access the official [Microsoft Makecode Arcade](https://arcade.makecode.com/) website. There are plenty of tutorials in there. Check them out.
+
+<img width="1438" alt="image" src="https://github.com/user-attachments/assets/642dcf65-1378-4c2a-a1e6-e4646ddf8b5a" />
 
 
 ### Adding games
 
-You can add any shared games to the platform. Access your own or any community games in a browser, inside the game editor you must press the share button and then click the option with a joystick action named kiosk. It will open an input field for you to add a code. Then in your Batocode-Arcade app select the **add game** option where a qrcode and a code show be displayed. Grab the code and put it in the previous mentioned input field. Your game will be add right away.
+You can add any shared games to the platform. Access your own or any community games in a browser, inside the game editor you must press the share button. 
+
+<img width="303" alt="image" src="https://github.com/user-attachments/assets/3f503fde-66be-4d64-848a-4ac842d6d1a6" />
+
+Then the share option will be displayed.
+
+<img width="952" alt="image" src="https://github.com/user-attachments/assets/2900e50a-becc-46f5-b0b9-c35321d04557" />
+
+Click share
+
+<img width="950" alt="image" src="https://github.com/user-attachments/assets/8aa301c5-79ed-4c7f-9df5-d037417dbe0b" />
+
+
+And then click the option with a joystick action named kiosk. It will open an input field for you to add a code.
+
+Then in your Batocode-Arcade app select the **add game** option.
+
+<img width="1434" alt="image" src="https://github.com/user-attachments/assets/64ee2bd8-6960-41e7-8da5-ea0640926e66" />
+
+A qrcode and a text code will be displayed. 
+
+<img width="1434" alt="image" src="https://github.com/user-attachments/assets/d09e2672-2672-4d41-a83b-d7f472894e9c" />
+
+Grab the text code and put it in the previous mentioned input field. Your game will be add right away.
+Navigate inside the app and you should find your new game added. Have fun!
 
 
 ## Building
