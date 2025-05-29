@@ -22,36 +22,101 @@ So, I rolled up my sleeves and built a custom wrapper app that would let his Mak
 
 The easiest way to install **BatoCode-Arcade** on Batocera is by using the custom Pacman repository hosted by this project.
 
-### 🔧 Steps:
+### Install from repository
+
+This project uses Github Actions together with Github pages to host two Pacman repositories ready to be used. This is the preferred installation method as it exports all the media files and gamelist details.
 
 1. **Open a Terminal**
 
-   Access the Batocera terminal either locally or via SSH:  
+   Access the Batocera terminal either locally or via SSH in same domestic network:  
    ```bash
    ssh root@batocera.local
    ```
+   
+   or
+
+   ```bash
+   ssh root@<your_batocera_local_domestic_ip>
+   ```
+
 2. **Add the Custom Repository**
 
-   Append the correct repository for your system architecture:
+   There are currently two repositories being hosted:
+   
+   - x86_64 packages are released in https://ramraiders.github.io/batocode-arcade/repo-db-x86_64
+   - aarch64 packages are released in https://ramraiders.github.io/batocode-arcade/repo-db-aarch64
+
+   If you are unsure about your system architecture run `uname -m`.
+
+   Edit the local Pacman config file `/userdata/system/pacman/pacman.conf` and add the following lines, using the correct repo server **for your architecture**:
+
    ```bash
-   arch=$(uname -m); grep -q "\[batocode-arcade\]" /userdata/system/pacman/pacman.conf || echo -e "\n[batocode-arcade]\nSigLevel = Optional TrustAll\nServer = https://ramraiders.github.io/batocode-arcade/repo-db-$arch" >> /userdata/system/pacman/pacman.conf
+   [batocode-arcade]
+   SigLevel = Optional TrustAll
+   Server = https://ramraiders.github.io/batocode-arcade/repo-db-<$arch>
    ```
+
+   for **x86_64** replace the last line with:
+
+   ```bash
+   Server = https://ramraiders.github.io/batocode-arcade/repo-db-x86_64
+   ```
+
+   for **aarch64** replace the last line with:
+
+   ```bash
+   Server = https://ramraiders.github.io/batocode-arcade/repo-db-aarch64
+   ```
+     
+
 3. **Update the Package Database**
 
    Refresh the package list to include the new repo:
    ```bash
    pacman -Sy
    ```
+
+4. **Check if the repo is listed**
+
+   Run the following command and check if it finds the package:
+
+   ```bash
+   pacman -Sl batocode-arcade
+   ```
+
 5. **Install BatoCode-Arcade**
 
-Use Pacman to install the package:
+   Use Pacman to install the package:
+   ```bash
+   pacman -S ports-batocode-arcade
+   ```
+
+### Installing manually
+
+
+### Updating
+ From the repository run 
+
+```bash
+pacman -Sy
+```
+
+to update the pacman db
+
+and then
 ```bash
 pacman -S ports-batocode-arcade
 ```
 
+### Uninstalling
 
-- fsf
-  asfas
+If you installed this project from the repo, just run:
+
+```bash
+packman -R ports-batocode-arcade
+```
+
+
 
 ## Usage
 
