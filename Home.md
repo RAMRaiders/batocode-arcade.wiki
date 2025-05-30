@@ -95,6 +95,13 @@ This project uses Github Actions together with Github pages to host two Pacman r
 
 
 
+
+
+### Running in another Linux distributions
+
+Just go with the compiled code from a release and give it a try!
+
+
 ### Gamelist.xml
 
 Installing from the repo will append the following info automatically. If you installed manually, you can just copy it here and append in `/userdata/roms/ports/gamelist.xml` inside the root tag:
