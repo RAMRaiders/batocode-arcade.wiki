@@ -43,8 +43,8 @@ This project uses Github Actions together with Github pages to host two Pacman r
 
    There are currently two repositories being hosted:
    
-   - x86_64 packages are released in https://ramraiders.github.io/batocode-arcade/repo-db-x86_64
-   - aarch64 packages are released in https://ramraiders.github.io/batocode-arcade/repo-db-aarch64
+   - x86_64 packages are released in https://ramraiders.github.io/batocode-arcade/x86_64
+   - aarch64 packages are released in https://ramraiders.github.io/batocode-arcade/aarch64
 
    If you are unsure about your system architecture run `uname -m` to find out.
 
@@ -53,19 +53,19 @@ This project uses Github Actions together with Github pages to host two Pacman r
    ```bash
    [batocode-arcade]
    SigLevel = Optional TrustAll
-   Server = https://ramraiders.github.io/batocode-arcade/repo-db-<$arch>
+   Server = https://ramraiders.github.io/batocode-arcade/<$arch>
    ```
 
    for **x86_64** replace the last line with:
 
    ```bash
-   Server = https://ramraiders.github.io/batocode-arcade/repo-db-x86_64
+   Server = https://ramraiders.github.io/batocode-arcade/x86_64
    ```
 
    for **aarch64** replace the last line with:
 
    ```bash
-   Server = https://ramraiders.github.io/batocode-arcade/repo-db-aarch64
+   Server = https://ramraiders.github.io/batocode-arcade/aarch64
    ```
      
 
@@ -78,7 +78,7 @@ This project uses Github Actions together with Github pages to host two Pacman r
 
 4. **Check if the repo is listed**
 
-   Run the following command and check if it finds the package:
+   Run the following command and check if the package is found:
 
    ```bash
    pacman -Sl batocode-arcade
