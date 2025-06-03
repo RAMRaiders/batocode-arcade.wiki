@@ -92,9 +92,7 @@ This project uses Github Actions together with Github pages to host two Pacman r
    ```
 
 ### Installing manually
-
-
-
+ Extract the released tar.gz file inside batocera's /userdata/roms/ports. Update your gamelist from the start menu and it should work right away. Additionally you should add the batocode-arcade.sh.key file that contains some basic key mappings to /userdata/roms/ports. And the images/video to their correspondent folder. You will then be able to edit the game metadata manually or by editing the gamelist.xml file.
 
 
 ### Running in another Linux distributions
