@@ -134,7 +134,7 @@ Installing from the repo will append the following info automatically. If you in
 
 If you installed from the repo this is already installed, else you'll need to add it create it in `/userdata/roms/ports/batocode-arcade.sh.keys`, feel free to add more shortcuts if you feel useful.
 
-Currently, this file exists here only to map the exit app action that by default is (Alt + F4) or (Ctrl + q).
+Currently, this file exists here only to map the exit app action using `Hotkey+start` buttons that by default is (Alt + F4) and the app reload combo that uses `Hotkey+east`, performing a window reload.
 
 ```bash
 {
@@ -148,6 +148,17 @@ Currently, this file exists here only to map the exit app action that by default
       "target": [
         "KEY_LEFTALT",
         "KEY_F4"
+      ]
+    },
+{
+      "trigger": [
+        "a",
+        "hotkey"
+      ],
+      "type": "key",
+      "target": [
+        "KEY_LEFTSHIFT",
+        "KEY_F5"
       ]
     }
   ]
@@ -261,10 +272,13 @@ This will produce the build files in the `dist` directory.
 
 This project includes a GitHub Actions workflow that automatically:
 
-- Builds Linux releases on Ubuntu runners when pushing a tag starting with `v` (e.g., v1.0.0)  
-- Packages the app as AppImage and tar.gz  
-- Creates a GitHub release  
-- Uploads the built artifacts and a helper launch script (`run-makocera.sh`) to the release assets  
+- Builds Linux releases on Ubuntu runners for arm64 and x64
+- Packages the app builds as tar.gz
+- Builds one pacman package per arch
+- Creates a GitHub release
+- Uploads the built artifacts and a helper launch script (`run-makocera.sh`) to the release assets
+- Uploads the packman releases to github pages
+- Github page will serve the two packman repositories
 
 To trigger the build and release workflow, simply push a new git tag matching `v*`.
 
